@@ -21,6 +21,12 @@ if config.config_file_name is not None:
 # add your model's MetaData object here
 # for 'autogenerate' support
 # Import module models here as you add them so Alembic autogenerate detects them.
+from app.modules.clients.models import ClientExpediteur  # noqa: F401
+from app.modules.colis.models import Colis, HistoriqueStatut  # noqa: F401
+from app.modules.destinataires.models import Destinataire  # noqa: F401
+from app.modules.livreurs.models import Livreur  # noqa: F401
+from app.modules.zones.models import Zone  # noqa: F401
+
 target_metadata = Base.metadata
 
 # other values from the config, defined by the needs of env.py,
