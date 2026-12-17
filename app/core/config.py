@@ -11,9 +11,9 @@ class Settings(BaseSettings):
 
     DATABASE_URL: str = "postgresql+psycopg://postgres:postgres@localhost:5432/youlogix"
 
-    LLM_API_URL: str = "http://localhost:11434/api/chat"
-    LLM_API_KEY: str = ""
-    LLM_MODEL: str = "llama3"
+    LLM_API_URL: str = "http://localhost:8001/v1/chat/completions"
+    LLM_API_KEY: str = "EMPTY"
+    LLM_MODEL: str = "outputs/merged_model"
     LLM_TIMEOUT_SECONDS: int = 30
 
     model_config = SettingsConfigDict(
